@@ -1,0 +1,359 @@
+.main {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.highlight {
+    color: #ff972e;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    background: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    top: 20px;
+    left: 30px;
+}
+
+.hero_logo {
+    position: absolute;
+
+}
+
+.hero_logo p {
+    margin-top: 15px;
+}
+
+.footer_logo p {
+    margin-top: 20px;
+    font-size: 40px;
+    color: black;
+}
+
+.hero_content {
+    max-width: 50%;
+    text-align: center;
+    margin: 100px;
+    padding: 50px;
+}
+
+.hero_content h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero_content p {
+    color: #777;
+    margin-top: 1rem;
+    margin-left: 30px;
+    width: 60%;
+}
+
+.hero_image img {
+    max-width: 100%;
+    position: relative;
+    top: -130px;
+}
+
+.brands {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: #ffffff;
+}
+
+.brands p {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.brands_logos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.why {
+    background: #111;
+    color: #fff;
+    padding: 7rem 2rem;
+    text-align: center;
+}
+
+.why_cards {
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+    margin-top: 2rem;
+}
+
+.card {
+    text-align: center;
+    color: #fff;
+    background-color: #111;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card p {
+    color: #777;
+    font-size: 0.7rem;
+    width: 60%;
+    margin-top: -10px;
+}
+
+.card svg {
+    background-color: #888888;
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+    border-radius: 7px;
+}
+
+.icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+
+.app_download {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9rem 10rem;
+    gap: 3rem;
+}
+
+.app_text {
+    max-width: 50%;
+}
+
+.app_text h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+.app_buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 3rem;
+    margin-left: 3rem;
+}
+
+.buttons {
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+    display: flex;
+}
+
+.buttons svg {
+    margin: 10px;
+}
+
+.buttonsText {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+.buttonsText span:first-of-type{
+    margin-top: 10px;
+}
+.buttonsText span{
+    margin-bottom: -10px;
+}
+
+.ellipse {
+    position: absolute;
+    width: 600px;
+    height: 350px;
+    background: #f85c1e;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.phones {
+    position: relative;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+}
+
+.phone {
+    width: 350px;
+    height: auto;
+    border-radius: 30px;
+}
+
+.phone_left {
+    transform: translateY(-120px);
+    margin-right: -50px;
+
+}
+
+.phone_right {
+    transform: translateY(-20px);
+    margin-left: -60px;
+}
+
+
+.footer {
+    background: #f1f1f1;
+    text-align: center;
+    padding: 50px 120px;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.flex {
+    display: flex;
+}
+
+.brand_info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 40%;
+}
+
+.line {
+    margin: 20px 0px;
+}
+
+.brand_info svg {
+    margin-right: 15px;
+}
+
+.footer_column {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 20%;
+    margin-top: 20px;
+}
+
+.footer_column h5 {
+    color: black;
+    font-weight: bold;
+}
+
+.footer_column li {
+    list-style: none;
+    display: flex;
+    padding: 15px 10px;
+}
+.footer_column li a{
+    color: black;
+    text-decoration: none;
+    margin-left: -45px;
+}
+.icons li {
+    display: inline;
+    margin-right: 60px;
+}
+
+.copyright {
+    margin-top: 50px;
+}
+
+.brands_flex{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 80px;
+    gap: 100px;
+}
+
+.brand img{
+    width: 200px;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.back_link{
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+.hero_image_elipse{
+    position: absolute;
+    width: 1000px;
+    height: 800px;
+    background: #f85c1e;
+    border-radius: 40%;
+    z-index: 0;
+}
+
+filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.modelsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.modelCard {
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.modelCard:hover {
+  transform: scale(1.05);
+}
+
+.modelCard img {
+  max-width: 100%;
+  height: auto;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
